@@ -67,6 +67,12 @@ quando o `main` recebe push.
 
 Supabase: projeto `wmkalrkerjmqzkjiowto`, região São Paulo.
 
+**Onde entrar no Supabase (12/12):** organização **"pedro uol"** (plano grátis,
+endereço `supabase.com/dashboard/org/gdumyytbtghkvaekmpum`), a mesma dos
+projetos LZ7 Requisições e MedHelper-Psi. Login provável:
+pedro.drumond@uol.com.br (a confirmar com o Pedro). O Pedro tem várias contas
+do Supabase; a do RH Tracker é outra.
+
 **Neste projeto só se acessa o Supabase do Clima Pro** (pedido do Pedro em
 30/10). O conector geral do Supabase, que enxerga RH Tracker, FounderFit e CRM
 RH, está bloqueado em `.claude/settings.local.json`. O acesso ao banco é pelo
