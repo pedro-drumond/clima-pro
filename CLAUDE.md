@@ -86,6 +86,11 @@ padrão `gemini-3.5-flash-lite`). O que ela sabe está em
 esse arquivo e publique a função de novo**, senão ela ensina errado. Limite de 30
 perguntas por empresa por dia. O que ela não resolve sai com `encaminhado = true`
 na tabela `carol_mensagens`, para o Pedro e o Mauro olharem uma vez por dia.
+A chave do Gemini vem de um projeto próprio "Clima Pro" no AI Studio da conta
+contato@rhrenovaveis.com.br, ligado à conta de faturamento "Pedro CPF pre pago"
+(pré-pago, o mesmo saldo do RH Tracker e dos vídeos). Nada novo na conta
+pessoal do Pedro, cujo pagamento é no CPF do pai. Se o saldo zerar, a Carol
+para junto com a IA do Tracker.
 
 **Orçamento só por preço de venda** (reunião de 13/10). Saiu o orçamento por
 margem e imposto e a escolha entre três modelos: "Novo orçamento" já abre a
