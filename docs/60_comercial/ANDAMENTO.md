@@ -25,3 +25,14 @@ modelo. Em aberto: a oferta (grátis? por quanto tempo? para quem?).
 - **Pedro:** vai mexer no sistema para deixá-lo funcional.
 - **Pedro:** separar o disparo em massa (início do ano) de um **grupo de teste
   agora**: o Mauro escolhe umas 5 pessoas para testar.
+
+## 12/12/2026 — Marco fora; nome novo; vídeos
+- **Pedro:** o Marco está fora do negócio (demorou demais). Não contar com ele
+  para nada, nem para o nome.
+- **Pedro:** trocar o nome "Clima Pro". Existe o concorrente climaproapp.com.br, e
+  o domínio climapro.com.br não protege o nome (quem manda é o registro no INPI).
+  Critérios: fácil, lembrar ar-condicionado/climatização, entendido por gente
+  simples, sem variação já em uso.
+- **Pedro:** vídeos planejados: um comercial (geral, sem "onde clicar"),
+  tutoriais por menu dentro do sistema, e texto por funcionalidade. Esperam o
+  nome novo.

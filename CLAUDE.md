@@ -1,8 +1,8 @@
 # Clima Pro
 
 Gerador de orçamento + mini CRM para instaladores de ar-condicionado. React + Vite,
-Supabase, publicado na Cloudflare Workers. Sócios: Pedro Drumond Jr, Mauro Filho e
-Marco Souto.
+Supabase, publicado na Cloudflare Workers. Sócios: Pedro Drumond Jr e Mauro Filho.
+O Marco Souto saiu em 12/12: não contar com ele para nada.
 
 ---
 
