@@ -103,21 +103,43 @@ Deno.serve(async (req: Request) => {
     }
   }
 
-  const r = await fetch(`https://generativelanguage.googleapis.com/v1beta/models/${modelo}:generateContent`, {
-    method: "POST",
-    headers: { "Content-Type": "application/json", "x-goog-api-key": chave },
-    body: JSON.stringify({
-      system_instruction: { parts: [{ text: INSTRUCOES }] },
-      contents: mensagens.map((m: any) => ({
-        role: m.papel === "carol" ? "model" : "user",
-        parts: [{ text: m.texto }],
-      })),
-      generationConfig: { temperature: 0.3, maxOutputTokens: 800 },
-    }),
+  const corpoGemini = JSON.stringify({
+    system_instruction: { parts: [{ text: INSTRUCOES }] },
+    contents: mensagens.map((m: any) => ({
+      role: m.papel === "carol" ? "model" : "user",
+      parts: [{ text: m.texto }],
+    })),
+    generationConfig: { temperature: 0.3, maxOutputTokens: 800 },
   })
-  const dados = await r.json().catch(() => null)
-  if (!r.ok) {
-    console.error("Gemini", r.status, JSON.stringify(dados))
+
+  // As chaves novas do AI Studio ("AQ.") às vezes são recusadas com
+  // ACCESS_TOKEN_TYPE_UNSUPPORTED no jeito clássico (header x-goog-api-key).
+  // Tenta o jeito clássico e, se der 401, os outros dois jeitos de mandar a
+  // chave. O registro do servidor mostra qual funcionou.
+  const base = `https://generativelanguage.googleapis.com/v1beta/models/${modelo}:generateContent`
+  const jeitos = [
+    { nome: "header", url: base, headers: { "x-goog-api-key": chave } },
+    { nome: "bearer", url: base, headers: { Authorization: `Bearer ${chave}` } },
+    { nome: "query", url: `${base}?key=${encodeURIComponent(chave)}`, headers: {} },
+  ]
+  let dados: any = null
+  let ok = false
+  for (const j of jeitos) {
+    const r = await fetch(j.url, {
+      method: "POST",
+      headers: { "Content-Type": "application/json", ...j.headers },
+      body: corpoGemini,
+    })
+    dados = await r.json().catch(() => null)
+    if (r.ok) {
+      ok = true
+      if (j.nome !== "header") console.log("Gemini respondeu pelo jeito", j.nome)
+      break
+    }
+    console.error("Gemini", j.nome, modelo, r.status, JSON.stringify(dados))
+    if (r.status !== 401) break
+  }
+  if (!ok) {
     return resposta({ erro: "A Carol não conseguiu responder agora. Tente de novo em instantes." }, 502)
   }
 
