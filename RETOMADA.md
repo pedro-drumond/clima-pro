@@ -93,6 +93,14 @@ Foi aberta só para ligar o `supabase-climapro` e ver quem usou o sistema.
 8. Depois: nome novo, cadastro aberto por página de entrada (usuário por
    e-mail), painel de uso para os sócios, divulgação para a base da Febrava.
 
+## Estratégia comercial
+
+Primeira versão registrada em 12/12/2026 (áudio do Pedro para o Mauro):
+`docs/60_comercial/ESTRATEGIA_COMERCIAL_inicial.md`. São quatro frentes:
+influenciadores, e-mail para a base da Febrava pela Elétron (só em janeiro),
+disparo por WhatsApp com um agente e um número novo, e geração de mais contatos.
+Falta definir a oferta. Antes de qualquer disparo é preciso ter o cadastro aberto.
+
 ## Perguntas em aberto
 
 - **Nome.** Existe um concorrente chamado ClimaPro (climaproapp.com.br, app de
