@@ -43,6 +43,33 @@ o Pedro falou; as ideias são dele.
   modelo**. A expectativa do Pedro é que seja simples: um padrão definido e a
   rotina de gerar e enriquecer a lista na internet.
 
+## Antes de divulgar: suporte e momento (acrescentado em 12/12, depois do retorno do Mauro)
+
+### Suporte de primeiro nível
+- Todo disparo, de e-mail, WhatsApp ou influenciador, manda a pessoa para o
+  sistema, e ela vai ter dúvidas. O time da Elétron não conhece ar-condicionado e
+  não pode parar o trabalho para atender. Sem um canal de atendimento, a ação
+  "desperdiça munição" (Mauro).
+- Combinado: atendimento de primeiro nível **100% por IA**. O Pedro treina o
+  agente.
+- Quando o agente não resolve (problema, pedido para falar com alguém, ou uma
+  oportunidade), ele responde com uma mensagem pronta dizendo que o time vai
+  entrar em contato, e o caso fica anotado.
+- **Uma vez por dia**, Pedro e Mauro olham os casos anotados num painel com link
+  que os dois acessam, e dividem quem chama quem. Não precisa ser na hora.
+- Ninguém será contratado agora: o suporte humano é dos dois sócios, com o tempo
+  que tiverem.
+
+### Momento
+- Mauro: no meio de Natal e Ano Novo as pessoas estão dispersas. Melhor fazer as
+  ações em janeiro, depois dos feriados.
+- Pedro: talvez a virada do ano seja o melhor momento, porque as pessoas
+  respondem mais. É hipótese, a decidir.
+- Combinado: separar as duas coisas.
+  - **Disparo em massa**: no início do ano.
+  - **Grupo de teste**: já. O Mauro escolhe umas 5 pessoas, com quem os dois têm
+    tempo de conversar, e elas testam o sistema.
+
 ## O que ainda precisa ser decidido
 - **A oferta.** O que se oferece, como e para quem. Teste grátis? Por quanto
   tempo? É grátis para sempre no começo?
@@ -59,9 +86,15 @@ o Pedro falou; as ideias são dele.
 | Pedro e Mauro | Definir a oferta (grátis, prazo, para quem) | antes de qualquer disparo |
 | Pedro e Mauro | Decidir o chip novo e a aprovação da Meta | antes do disparo por WhatsApp |
 | Elétron | Disparo de e-mail para a base | início de janeiro |
+| Mauro | Escolher umas 5 pessoas para o grupo de teste | agora |
+| Pedro | Deixar o sistema funcional para o grupo de teste | agora |
+| Pedro | Treinar o agente de IA de suporte, com as mensagens prontas | antes do disparo em massa |
+| Pedro | Painel com link para os dois verem, uma vez por dia, os casos que precisam de gente | antes do disparo em massa |
+| Pedro e Mauro | Decidir a data do disparo em massa (janeiro depois dos feriados, ou a virada do ano) | até o fim de dezembro |
 
 ## Observação do Claude, para os dois avaliarem
-Qualquer uma das quatro frentes leva a pessoa a querer entrar no sistema, e hoje
+O grupo de teste de 5 pessoas não depende do cadastro aberto: o Pedro cria as
+5 contas na conta master. O disparo em massa depende. Qualquer uma das quatro frentes leva a pessoa a querer entrar no sistema, e hoje
 **não existe cadastro aberto**: só o Pedro, na conta master, cria contas, uma por
 uma. Antes do primeiro disparo é preciso ter a página de entrada onde a pessoa
 cria a própria conta, que já estava nos planos. Sem ela, cada interessado vira um
