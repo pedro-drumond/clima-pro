@@ -77,6 +77,16 @@ servidor `supabase-climapro` do `.mcp.json`, preso ao projeto
 
 ## Decisões que não dá para deduzir do código
 
+**A Carol (assistente de IA, 12/12).** Botão flutuante no canto de baixo à
+direita (`src/componentes/Carol.jsx`), coluna de conversa à direita. Quem
+responde é a função de servidor `carol` (`supabase/funcoes/carol/`), que chama o
+Gemini com a chave do secret `GEMINI_API_KEY` (modelo no secret `GEMINI_MODEL`,
+padrão `gemini-3.5-flash-lite`). O que ela sabe está em
+`supabase/funcoes/carol/conhecimento.ts`: **mudou uma tela ou a Ajuda, atualize
+esse arquivo e publique a função de novo**, senão ela ensina errado. Limite de 30
+perguntas por empresa por dia. O que ela não resolve sai com `encaminhado = true`
+na tabela `carol_mensagens`, para o Pedro e o Mauro olharem uma vez por dia.
+
 **Orçamento só por preço de venda** (reunião de 13/10). Saiu o orçamento por
 margem e imposto e a escolha entre três modelos: "Novo orçamento" já abre a
 ficha, e cada item entra com o preço que o cliente paga. Na biblioteca também

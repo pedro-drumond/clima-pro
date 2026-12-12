@@ -35,3 +35,9 @@ Quando entrar cliente pagante, vale trocar pelo plano Pro do Supabase
 
 `criar-conta` e `trocar-senha` rodam como Edge Function e só aceitam chamada de
 quem é master. Elas não estão versionadas aqui ainda.
+
+`carol` (12/12/2026) é a assistente de IA. O código está em `funcoes/carol/`:
+`index.ts` (fala com o Gemini, aplica o limite diário e grava em
+`carol_mensagens`) e `conhecimento.ts` (o que ela sabe). Para publicar, o Claude
+usa o acesso direto ao Supabase do Clima Pro. Precisa do secret
+`GEMINI_API_KEY`, que só o Pedro cadastra.

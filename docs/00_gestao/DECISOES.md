@@ -205,3 +205,14 @@ Status possíveis: **Decidida** · **Aberta** · **Revista** (neste caso, dizer 
 - Banco: `orcamentos.preco_final` e `orcamento_itens.oculto` (migração
   20261014120000), colada pelo Pedro no SQL Editor.
 
+### D32 — Carol, a assistente de IA do sistema
+- Status: **Decidida** pelo Pedro em 12/12/2026.
+- Botão flutuante no canto de baixo, coluna de conversa à direita, em todas as
+  telas de quem está logado (não na proposta do cliente final). Gemini, chamado
+  por uma função de servidor; a chave nunca vai para o navegador.
+- Ela só explica como usar o sistema, a partir do mesmo conteúdo da Ajuda. O que
+  não resolve (erro, pedido para falar com alguém, preço, conta, senha) recebe a
+  mensagem de que o time vai entrar em contato e fica marcado para o Pedro e o
+  Mauro olharem uma vez por dia (estratégia comercial de 12/12).
+- Limite de 30 perguntas por empresa por dia, para não gerar conta alta.
+
