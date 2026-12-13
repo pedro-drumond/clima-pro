@@ -103,6 +103,13 @@ ACCESS_TOKEN_TYPE_UNSUPPORTED (defeito do Google). Quando o Google corrigir,
 trocar para a chave desse projeto. Se o saldo zerar, a Carol para junto com o
 Tracker.
 
+**Termos de Uso e Privacidade (13/12).** São para o **usuário da plataforma**,
+não para o cliente dele. Janela de aceite no primeiro acesso
+(`src/componentes/AceiteTermos.jsx`), gravada em `aceites_termos`; textos em
+`src/dados/legal.js` (subir `VERSAO_TERMOS` obriga novo aceite). Controladora:
+RH Renováveis; encarregado: Pedro. **Nada de link dos termos na proposta nem na
+Ajuda** (Pedro, 13/12): só na tela de entrada e na janela de aceite.
+
 **Orçamento só por preço de venda** (reunião de 13/10). Saiu o orçamento por
 margem e imposto e a escolha entre três modelos: "Novo orçamento" já abre a
 ficha, e cada item entra com o preço que o cliente paga. Na biblioteca também
