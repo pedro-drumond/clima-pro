@@ -3390,3 +3390,64 @@ h2 .dica {
     display: none;
   }
 }
+
+/* ----- páginas de privacidade e termos ----- */
+
+.legal {
+  max-width: 760px;
+  margin: 5vh auto 8vh;
+  padding: 0 20px;
+}
+
+.legal h1 {
+  font-size: 24px;
+  margin: 0 0 4px;
+}
+
+.legal h2 {
+  font-size: 17px;
+  margin: 30px 0 10px;
+}
+
+.legal p,
+.legal li {
+  font-size: 15px;
+  line-height: 1.7;
+  text-align: justify;
+}
+
+.legal ul {
+  padding-left: 22px;
+}
+
+.legal-pe {
+  display: flex;
+  justify-content: center;
+  gap: 8px;
+  margin-top: 28px;
+  font-size: 13px;
+  color: var(--texto-fraco);
+}
+
+.legal-pe a {
+  color: var(--texto-fraco);
+}
+
+.aceite-caixa {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  font-size: 14px;
+  margin-top: var(--esp-2);
+  cursor: pointer;
+}
+
+.aceite-caixa input {
+  margin-top: 3px;
+}
+
+@media print {
+  .legal-pe {
+    display: none;
+  }
+}

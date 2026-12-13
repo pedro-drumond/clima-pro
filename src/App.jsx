@@ -15,6 +15,7 @@ import Ajuda from './telas/Ajuda.jsx'
 import Master from './telas/Master.jsx'
 import MasterParametros from './telas/MasterParametros.jsx'
 import Proposta from './telas/Proposta.jsx'
+import { Privacidade, Termos } from './telas/Legal.jsx'
 
 export default function App() {
   return (
@@ -22,6 +23,8 @@ export default function App() {
       <Route path="/entrar" element={<Entrar />} />
       <Route path="/nova-senha" element={<NovaSenha />} />
       <Route path="/proposta/:id" element={<Proposta />} />
+      <Route path="/privacidade" element={<Privacidade />} />
+      <Route path="/termos" element={<Termos />} />
       <Route path="/*" element={<Interno />} />
     </Routes>
   )

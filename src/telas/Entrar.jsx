@@ -56,6 +56,12 @@ export default function Entrar() {
       <button className="botao texto" onClick={esqueci}>
         Esqueci a senha
       </button>
+
+      <p className="legal-pe">
+        <a href="#/privacidade">Política de Privacidade</a>
+        <span>·</span>
+        <a href="#/termos">Termos de Uso</a>
+      </p>
     </div>
   )
 }

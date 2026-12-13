@@ -98,6 +98,12 @@ Menu, nesta ordem: Orçamentos, Clientes, Biblioteca, Financeiro, Minha empresa,
   ("Escolher arquivo" para subir a logo).
 - "Lembrete de limpeza": quantos meses depois da entrega o cliente volta para a lista.
 
+# Privacidade e Termos de Uso
+- No primeiro acesso aparece a janela "Termos de Uso e Privacidade": marcar
+  "Li e aceito..." e clicar em "Continuar". Sem isso o sistema não libera.
+- Os textos ficam na tela de entrada (links no pé) e nos endereços #/privacidade
+  e #/termos. Dúvida sobre dados pessoais ou pedido de exclusão: encaminhe.
+
 # O que o sistema NÃO tem (não invente)
 - Cadastro de conta pelo próprio usuário: quem cria contas é o time do Clima Pro.
 - Agenda de visitas, ordem de serviço, controle de caixa, contas a pagar, nota fiscal.

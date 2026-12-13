@@ -3,6 +3,7 @@ import { NavLink, useNavigate } from 'react-router-dom'
 import { observar, usuarioAtual, contaAtual, sair, banco, estaCarregando } from '../dados/armazenamento.js'
 import { gravarPendentes } from '../dados/acoes.js'
 import Carol from './Carol.jsx'
+import AceiteTermos from './AceiteTermos.jsx'
 
 export function useDados() {
   const [, forcar] = useState(0)
@@ -63,6 +64,7 @@ export function Moldura({ children }) {
       </header>
       <div className="conteudo">{children}</div>
       <Carol />
+      <AceiteTermos />
     </div>
   )
 }
