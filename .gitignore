@@ -17,3 +17,7 @@ dist
 
 # cópia completa das conversas: fica na pasta, não no GitHub
 docs/claude/*.zip
+
+# planilhas de leads: dados pessoais, ficam só no Mac, nunca no GitHub
+docs/60_comercial/leads/*.xlsx
+docs/60_comercial/leads/*.csv

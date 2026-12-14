@@ -36,3 +36,8 @@ modelo. Em aberto: a oferta (grátis? por quanto tempo? para quem?).
 - **Pedro:** vídeos planejados: um comercial (geral, sem "onde clicar"),
   tutoriais por menu dentro do sistema, e texto por funcionalidade. Esperam o
   nome novo.
+
+## 14/12/2026 — base de leads da Febrava salva
+- **Pedro:** salvou a lista de leads da Febrava, captada em outubro de 2026, com 1.761 contatos. A base é nossa, captada no evento, e as pessoas autorizaram o contato.
+- A campanha ainda não foi decidida.
+- Arquivo: `docs/60_comercial/leads/` (fica fora do GitHub).
