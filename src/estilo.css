@@ -111,13 +111,15 @@ p {
   color: #fff;
 }
 
-.topo-marca .logo {
+.topo-marca .logo,
+.entrar-marca .logo {
   color: #7fc5e8;
 }
 
-.topo-marca i {
-  font-style: italic;
-  font-weight: 700;
+.topo-marca i,
+.entrar-marca i {
+  font-style: normal;
+  font-weight: 400;
 }
 
 .menu {
@@ -1068,6 +1070,9 @@ td.n {
 }
 
 .entrar-marca {
+  display: flex;
+  align-items: center;
+  gap: 10px;
   background: var(--marca);
   color: #fff;
   border-radius: var(--raio);

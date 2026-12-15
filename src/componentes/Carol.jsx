@@ -5,7 +5,7 @@ import { supabase } from '../dados/supabase.js'
 // conversa. Quem responde é a função de servidor `carol`, que fala com o Gemini;
 // a conversa fica só na tela (o servidor guarda cada pergunta para o painel).
 
-const BOAS_VINDAS = 'Oi! Eu sou a Carol. Posso te ajudar a usar o Clima Pro. O que você quer saber?'
+const BOAS_VINDAS = 'Oi! Eu sou a Carol. Posso te ajudar a usar o Tekclima. O que você quer saber?'
 
 function Rosto({ tamanho = 26 }) {
   return (
@@ -67,7 +67,7 @@ export default function Carol() {
   return (
     <>
       {!aberta ? (
-        <button className="carol-botao" title="Carol, assistente do Clima Pro" onClick={() => setAberta(true)}>
+        <button className="carol-botao" title="Carol, assistente do Tekclima" onClick={() => setAberta(true)}>
           <Rosto />
         </button>
       ) : null}

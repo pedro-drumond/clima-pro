@@ -56,7 +56,7 @@ export default function AceiteTermos() {
           <h2>Termos de Uso e Privacidade</h2>
         </div>
         <p>
-          Para continuar usando o Clima Pro, leia e aceite os{' '}
+          Para continuar usando o Tekclima, leia e aceite os{' '}
           <a href="#/termos" target="_blank" rel="noreferrer">
             Termos de Uso
           </a>{' '}

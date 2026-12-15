@@ -1,4 +1,4 @@
-// Política de Privacidade e Termos de Uso do Clima Pro.
+// Política de Privacidade e Termos de Uso do Tekclima.
 // O texto vem de docs/70_juridico/POLITICA_E_TERMOS_v1_rascunho.md (adaptado do
 // RH Tracker em 13/12/2026, aprovado pelo Pedro). Mudou algo relevante aqui?
 // Suba a VERSAO: todo usuário terá de aceitar de novo, e o aceite antigo fica
@@ -6,13 +6,13 @@
 //
 // Formatação: "## título", "- item", "**negrito**" e parágrafo comum.
 
-export const VERSAO_TERMOS = '1'
-export const ATUALIZADO_EM = '13 de dezembro de 2026'
+export const VERSAO_TERMOS = '2'
+export const ATUALIZADO_EM = '15 de dezembro de 2026'
 
 export const PRIVACIDADE = `
 ## 1. Comece por aqui
 
-O **Clima Pro** é um sistema de orçamento e acompanhamento de clientes para instaladores de ar-condicionado, operado pela **RH RENOVÁVEIS GESTÃO DE PESSOAS E NEGÓCIOS LTDA**, CNPJ 38.362.797/0001-40.
+O **Tekclima** é um sistema de orçamento e acompanhamento de clientes para instaladores de ar-condicionado, operado pela **RH RENOVÁVEIS GESTÃO DE PESSOAS E NEGÓCIOS LTDA**, CNPJ 38.362.797/0001-40.
 
 Duas situações diferentes acontecem aqui, e o que vale para você depende de qual é a sua:
 
@@ -146,9 +146,9 @@ Contato: **contato@rhrenovaveis.com.br**. Endereço: R. Gustavo Ambrust, 36, Con
 `
 
 export const TERMOS = `
-## 1. O que é o Clima Pro
+## 1. O que é o Tekclima
 
-O Clima Pro é um sistema para instaladores de ar-condicionado. Com ele, o instalador:
+O Tekclima é um sistema para instaladores de ar-condicionado. Com ele, o instalador:
 - monta orçamentos e envia a proposta por link;
 - acompanha os clientes;
 - registra os serviços.

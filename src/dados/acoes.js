@@ -22,7 +22,7 @@ import {
 
 function avisarErro(erro, onde) {
   if (!erro) return false
-  console.error('[Clima Pro] falhou em ' + onde, erro)
+  console.error('[Tekclima] falhou em ' + onde, erro)
   recarregar()
   return true
 }

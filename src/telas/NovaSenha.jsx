@@ -1,7 +1,7 @@
 import React, { useState } from 'react'
 import { useNavigate } from 'react-router-dom'
 import { trocarMinhaSenha } from '../dados/armazenamento.js'
-import { Texto } from '../componentes/base.jsx'
+import { Texto, Marca } from '../componentes/base.jsx'
 
 export default function NovaSenha() {
   const [senha, setSenha] = useState('')
@@ -33,7 +33,7 @@ export default function NovaSenha() {
 
   return (
     <div className="entrar">
-      <div className="entrar-marca">Clima Pro</div>
+      <div className="entrar-marca"><Marca /></div>
       <form className="bloco" onSubmit={enviar}>
         <h2>Escolher nova senha</h2>
         <Texto rotulo="Nova senha" valor={senha} aoMudar={setSenha} type="password" autoComplete="new-password" />

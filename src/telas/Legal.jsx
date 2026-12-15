@@ -1,5 +1,6 @@
 import React from 'react'
 import { Link } from 'react-router-dom'
+import { Marca } from '../componentes/base.jsx'
 import { PRIVACIDADE, TERMOS, ATUALIZADO_EM, VERSAO_TERMOS } from '../dados/legal.js'
 
 // páginas públicas: abrem sem login, porque o cliente do instalador e quem
@@ -15,7 +16,7 @@ export function Termos() {
 function PaginaLegal({ titulo, texto }) {
   return (
     <div className="legal">
-      <div className="entrar-marca">Clima Pro</div>
+      <div className="entrar-marca"><Marca /></div>
       <h1>{titulo}</h1>
       <p className="fraco">
         Versão {VERSAO_TERMOS}, atualizada em {ATUALIZADO_EM}.

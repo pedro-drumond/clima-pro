@@ -1,9 +1,9 @@
-// O que a Carol sabe sobre o Clima Pro. É o mesmo conteúdo da Central de Ajuda
+// O que a Carol sabe sobre o Tekclima. É o mesmo conteúdo da Central de Ajuda
 // (src/telas/Ajuda.jsx), escrito para ela responder. Mudou uma tela ou a Ajuda?
 // Atualize aqui também e publique a função de novo, senão a Carol ensina errado.
 
 export const CONHECIMENTO = `
-# O Clima Pro
+# O Tekclima
 Sistema para o instalador de ar-condicionado montar orçamentos com a marca dele,
 mandar pelo WhatsApp, receber a aprovação do cliente pelo link e acompanhar quem
 chamar de novo. Funciona no celular e no computador, pelo navegador.
@@ -105,9 +105,9 @@ Menu, nesta ordem: Orçamentos, Clientes, Biblioteca, Financeiro, Minha empresa,
   e #/termos. Dúvida sobre dados pessoais ou pedido de exclusão: encaminhe.
 
 # O que o sistema NÃO tem (não invente)
-- Cadastro de conta pelo próprio usuário: quem cria contas é o time do Clima Pro.
+- Cadastro de conta pelo próprio usuário: quem cria contas é o time do Tekclima.
 - Agenda de visitas, ordem de serviço, controle de caixa, contas a pagar, nota fiscal.
 - Mensagens automáticas de WhatsApp: só existe o envio do orçamento, feito pelo usuário.
-- Aplicativo de loja: o Clima Pro abre pelo navegador.
+- Aplicativo de loja: o Tekclima abre pelo navegador.
 - "Esqueci a senha" ainda não envia e-mail.
 `

@@ -1,6 +1,6 @@
 import React from 'react'
 import { Routes, Route, Navigate, useLocation } from 'react-router-dom'
-import { Moldura, useDados } from './componentes/base.jsx'
+import { Moldura, Marca, useDados } from './componentes/base.jsx'
 import Entrar from './telas/Entrar.jsx'
 import NovaSenha from './telas/NovaSenha.jsx'
 import Orcamentos from './telas/Orcamentos.jsx'
@@ -34,7 +34,7 @@ function Interno() {
   const { usuario, carregando } = useDados()
   const local = useLocation()
 
-  if (carregando) return <div className="entrar"><div className="entrar-marca">Clima Pro</div></div>
+  if (carregando) return <div className="entrar"><div className="entrar-marca"><Marca /></div></div>
   if (!usuario) return <Navigate to="/entrar" replace state={{ de: local.pathname }} />
   const master = usuario.papel === 'master'
 

@@ -1,7 +1,7 @@
 import React, { useState } from 'react'
 import { useNavigate, Navigate } from 'react-router-dom'
 import { entrar, usuarioAtual, recuperarSenha } from '../dados/armazenamento.js'
-import { Texto } from '../componentes/base.jsx'
+import { Texto, Marca } from '../componentes/base.jsx'
 
 export default function Entrar() {
   const [email, setEmail] = useState('')
@@ -41,7 +41,7 @@ export default function Entrar() {
 
   return (
     <div className="entrar">
-      <div className="entrar-marca">Clima Pro</div>
+      <div className="entrar-marca"><Marca /></div>
 
       <form className="bloco" onSubmit={enviar}>
         <Texto rotulo="E-mail" valor={email} aoMudar={setEmail} type="email" autoComplete="username" />

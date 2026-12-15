@@ -56,10 +56,7 @@ export function Moldura({ children }) {
         <span className="topo-conta">{conta ? conta.nomeFantasia : usuario ? usuario.nome : ''}</span>
 
         <span className="topo-marca">
-          <Logo />
-          <span>
-            Clima <i>Pro</i>
-          </span>
+          <Marca />
         </span>
       </header>
       <div className="conteudo">{children}</div>
@@ -102,7 +99,19 @@ function IconeFechar() {
   )
 }
 
-// marca do Clima Pro: o aparelho com cara de quem está satisfeito
+// o nome do sistema com o aparelho sorrindo do lado; usado no topo e na entrada
+export function Marca() {
+  return (
+    <>
+      <Logo />
+      <span>
+        Tek<i>clima</i>
+      </span>
+    </>
+  )
+}
+
+// marca do Tekclima: o aparelho com cara de quem está satisfeito
 export function Logo({ tamanho = 30 }) {
   return (
     <svg

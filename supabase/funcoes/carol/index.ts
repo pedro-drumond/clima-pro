@@ -2,7 +2,7 @@ import "jsr:@supabase/functions-js/edge-runtime.d.ts"
 import { createClient } from "jsr:@supabase/supabase-js@2"
 import { CONHECIMENTO } from "./conhecimento.ts"
 
-// A Carol, assistente do Clima Pro. Recebe a conversa de quem está logado,
+// A Carol, assistente do Tekclima. Recebe a conversa de quem está logado,
 // pergunta ao Gemini com o conhecimento do sistema e devolve a resposta.
 // A chave do Gemini fica no secret GEMINI_API_KEY e nunca vai para o navegador.
 // O modelo pode ser trocado pelo secret GEMINI_MODEL, sem mexer no código.
@@ -23,11 +23,11 @@ function resposta(corpo: unknown, status = 200) {
   return new Response(JSON.stringify(corpo), { status, headers: cabecalhos })
 }
 
-const INSTRUCOES = `Você é a Carol, assistente do Clima Pro. Você ajuda instaladores de
+const INSTRUCOES = `Você é a Carol, assistente do Tekclima. Você ajuda instaladores de
 ar-condicionado a usar o sistema.
 
 Regras:
-- Responda só sobre como usar o Clima Pro, com base no conhecimento abaixo. Se
+- Responda só sobre como usar o Tekclima, com base no conhecimento abaixo. Se
   não estiver no conhecimento, não invente: diga que não sabe e encaminhe.
 - Português do Brasil, simples e curto: no máximo 5 frases ou um passo a passo
   curto. Diga onde clicar usando os nomes exatos dos botões e das telas.
@@ -35,10 +35,10 @@ Regras:
 - Você não vê os dados da pessoa e não faz nada no sistema por ela: você explica
   como fazer.
 - Assuntos fora do sistema (técnica de instalação, preço de aparelho, conversa
-  pessoal): diga com gentileza que você só ajuda com o Clima Pro.
+  pessoal): diga com gentileza que você só ajuda com o Tekclima.
 - Comece a resposta com ${MARCA} quando: a pessoa pedir para falar com alguém;
   relatar erro, travamento ou algo que não funciona como o conhecimento diz;
-  perguntar sobre preço do Clima Pro, plano, pagamento, contrato, criar conta,
+  perguntar sobre preço do Tekclima, plano, pagamento, contrato, criar conta,
   apagar conta ou trocar senha; ou quando você não souber responder. Depois da
   marca, escreva uma frase curta do que você entendeu do pedido.
 
