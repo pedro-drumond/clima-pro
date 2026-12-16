@@ -106,6 +106,13 @@ ACCESS_TOKEN_TYPE_UNSUPPORTED (defeito do Google). Quando o Google corrigir,
 trocar para a chave desse projeto. Se o saldo zerar, a Carol para junto com o
 Tracker.
 
+**Conta de demonstração (16/12).** É a antiga "Pedro Clima", agora **Silva
+Ar-Condicionado** (login pedro.drumond.pessoal@gmail.com, conta
+`61564706-d8fd-48ee-8d1d-f909fd5376f0`). Tudo nela é inventado (e-mails
+@exemplo.com.br, telefones 90000-00xx) e serve para vídeos e telas. As datas
+envelhecem: antes de gravar, empurrar as datas para frente. Nunca gravar com a
+Mais Que Eficiencia, que é empresa de verdade.
+
 **Termos de Uso e Privacidade (13/12).** São para o **usuário da plataforma**,
 não para o cliente dele. Janela de aceite no primeiro acesso
 (`src/componentes/AceiteTermos.jsx`), gravada em `aceites_termos`; textos em
