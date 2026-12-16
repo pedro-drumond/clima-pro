@@ -2,6 +2,7 @@ import React from 'react'
 import { useDados, Texto, Numero, Escolha, Campo } from '../componentes/base.jsx'
 import { parametros } from '../dados/armazenamento.js'
 import { salvarConta, salvarParametrosDaConta } from '../dados/acoes.js'
+import { reduzirLogo } from '../dados/logo.js'
 
 export default function Empresa() {
   const { conta } = useDados()
@@ -57,7 +58,7 @@ export default function Empresa() {
                     const f = e.target.files && e.target.files[0]
                     if (!f) return
                     const leitor = new FileReader()
-                    leitor.onload = () => mudar({ logo: String(leitor.result) })
+                    leitor.onload = async () => mudar({ logo: await reduzirLogo(String(leitor.result)) })
                     leitor.readAsDataURL(f)
                   }}
                 />

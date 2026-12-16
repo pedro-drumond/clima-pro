@@ -1,7 +1,8 @@
 import React, { useEffect, useState } from 'react'
 import { NavLink, useNavigate } from 'react-router-dom'
 import { observar, usuarioAtual, contaAtual, sair, banco, estaCarregando } from '../dados/armazenamento.js'
-import { gravarPendentes } from '../dados/acoes.js'
+import { gravarPendentes, salvarConta } from '../dados/acoes.js'
+import { logoPesada, reduzirLogo } from '../dados/logo.js'
 import Carol from './Carol.jsx'
 import AceiteTermos from './AceiteTermos.jsx'
 
@@ -20,6 +21,17 @@ export function Moldura({ children }) {
   const { usuario, conta } = useDados()
   const navegar = useNavigate()
   const master = usuario && usuario.papel === 'master'
+
+  // logo antiga, gravada antes de existir a redução: diminui sozinha na
+  // primeira vez que o dono entra
+  const logo = conta?.logo
+  useEffect(() => {
+    if (!logoPesada(logo)) return
+    reduzirLogo(logo).then((menor) => {
+      const atual = contaAtual()
+      if (menor !== logo && atual?.logo === logo) salvarConta({ ...atual, logo: menor })
+    })
+  }, [logo])
 
   return (
     <div className="app">
