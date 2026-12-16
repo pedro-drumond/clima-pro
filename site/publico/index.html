@@ -66,7 +66,7 @@
         letter-spacing: -0.01em;
       }
       .abertura p {
-        font-size: 18px;
+        font-size: 16px;
         line-height: 1.6;
         color: #c5d6e6;
         margin: 0 0 28px;
@@ -123,19 +123,20 @@
 
       @media (max-width: 720px) {
         .abertura h1 { font-size: 28px; }
-        .abertura p { font-size: 16.5px; }
+        .abertura p { font-size: 15.5px; }
         .grade { grid-template-columns: 1fr; gap: 26px; }
       }
     
       .abertura .dentro { max-width: 940px; }
-      .abertura p.slogan { text-align: left; } .slogan { font-size: 15px; color: #7fc5e8; font-weight: 600; margin: 0 0 22px; }
+      .abertura p.slogan { text-align: left; font-size: 20px; line-height: 1.45; color: #7fc5e8; font-weight: 600; margin: 0 0 22px; }
       section[id] { scroll-margin-top: 70px; }
       .topo { position: sticky; top: 0; z-index: 5; }
       .contato p { color: var(--texto-fraco); margin: 0 0 18px; }
       .contato .botao { background: var(--marca); color: #fff; }
       .contato .botao:hover { background: var(--marca-clara); }
       @media (max-width: 720px) {
-          .menu { gap: 12px; }
+          .abertura p.slogan { font-size: 18px; }
+        .menu { gap: 12px; }
         .menu a.item { font-size: 14px; }
         .entrar { padding: 6px 12px; }
         .marca { font-size: 16px; }
@@ -165,7 +166,7 @@
       <div class="dentro">
         <div>
           <h1>Orçamento e gestão de clientes</h1>
-          <p class="slogan">Seu serviço em evidência. Orçamentos que não esfriam.</p>
+          <p class="slogan">Para quem vende, instala e faz manutenção em <span style="white-space:nowrap">ar-condicionado.</span></p>
           <p>
             Monte o orçamento em minutos, mande a proposta com a sua marca pelo WhatsApp e deixe o cliente aprovar
             pelo celular. O Tekclima lembra quem você precisa chamar, ajudando a aumentar as vendas e mantendo a qualidade.
