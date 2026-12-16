@@ -155,8 +155,8 @@ export function FolhaProposta({
                 {i.nome}
                 <div className="fraco">{i.unidade}</div>
               </td>
-              <td className="n">{i.qtd}</td>
-              {mostrarUnitario ? <td className="n">{moeda(preco(i))}</td> : null}
+              <td className="n" data-rotulo="Qtd.">{i.qtd}</td>
+              {mostrarUnitario ? <td className="n" data-rotulo="Un.">{moeda(preco(i))}</td> : null}
               <td className="n">{moeda(i.qtd * preco(i))}</td>
             </tr>
           ))}
@@ -166,8 +166,8 @@ export function FolhaProposta({
                 Seguro do equipamento
                 <div className="fraco">cobertura de 1 ano</div>
               </td>
-              <td className="n">1</td>
-              {mostrarUnitario ? <td className="n">{moeda(premio)}</td> : null}
+              <td className="n" data-rotulo="Qtd.">1</td>
+              {mostrarUnitario ? <td className="n" data-rotulo="Un.">{moeda(premio)}</td> : null}
               <td className="n">{moeda(premio)}</td>
             </tr>
           ) : null}

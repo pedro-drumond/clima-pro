@@ -866,6 +866,11 @@ td.n {
   border-radius: var(--raio);
 }
 
+/* a regra geral pinta o nome com a cor da proposta, que aqui é a do fundo */
+.proposta .faixa-marca .nome-empresa {
+  color: #fff;
+}
+
 .faixa-esquerda {
   display: flex;
   align-items: center;
@@ -1625,6 +1630,7 @@ td.n {
   .ficha {
     display: flex;
     flex-direction: column;
+    align-items: stretch;
     gap: var(--esp-3);
   }
   .coluna-lado {
@@ -3454,5 +3460,177 @@ h2 .dica {
 @media print {
   .legal-pe {
     display: none;
+  }
+}
+
+/* ----- itens do orçamento no celular -----
+   As colunas fixas da tabela somam quase 400px e não sobrava largura para o
+   nome: ele saía uma letra por linha. Aqui cada item vira um bloco: o nome em
+   cima, os números embaixo, cada um com o seu título. */
+
+@media (max-width: 760px) {
+  .tabela-itens,
+  .tabela-itens tbody,
+  .tabela-itens tfoot {
+    display: block;
+  }
+
+  .tabela-itens colgroup,
+  .tabela-itens thead,
+  .tabela-itens tfoot td:not(.coluna-na-proposta) {
+    display: none;
+  }
+
+  .tabela-itens tbody tr {
+    display: grid;
+    grid-template-columns: 64px 100px minmax(0, 1fr);
+    gap: 10px 12px;
+    align-items: end;
+    padding: 14px 0;
+    border-bottom: 1px solid var(--linha-suave, var(--linha));
+    position: relative;
+  }
+
+  .tabela-itens tbody td,
+  .tabela-itens tbody td.c,
+  .tabela-itens tbody td.n {
+    display: block;
+    border-bottom: none;
+    padding: 0;
+  }
+
+  .tabela-itens tbody td:first-child {
+    grid-column: 1 / -1;
+    padding-right: 40px;
+  }
+
+  .tabela-itens tbody td[data-rotulo]::before {
+    content: attr(data-rotulo);
+    display: block;
+    margin-bottom: 4px;
+    font-size: 12px;
+    font-weight: 600;
+    color: var(--texto-fraco);
+    text-align: left;
+  }
+
+  .tabela-itens tbody td.n::before {
+    text-align: right;
+  }
+
+  /* o total não tem caixa em volta: a folga deixa o número na mesma linha dos
+     que estão dentro das caixas */
+  .tabela-itens tbody td.n {
+    padding-bottom: 6px;
+  }
+
+  .tabela-itens tbody td.n::before {
+    margin-bottom: 11px;
+  }
+
+  .tabela-itens tbody td.coluna-na-proposta {
+    grid-column: 1 / -1;
+    display: flex;
+    flex-direction: row-reverse;
+    justify-content: flex-end;
+    align-items: center;
+    gap: 8px;
+  }
+
+  .tabela-itens tbody td.coluna-na-proposta::before {
+    margin-bottom: 0;
+  }
+
+  .tabela-itens tbody td.acoes-item {
+    position: absolute;
+    top: 10px;
+    right: 0;
+  }
+
+  .tabela-itens tfoot tr,
+  .tabela-itens tfoot td.coluna-na-proposta {
+    display: block;
+    text-align: left;
+    padding-left: 0;
+  }
+}
+
+/* ----- a proposta no celular -----
+   É por aqui que o cliente quase sempre abre. A tabela de quatro colunas e o
+   cabeçalho de uma linha só não cabem: o valor e a validade saíam cortados.
+   Só na tela: o PDF continua com a tabela. E não vale para as miniaturas da
+   tela de Modelos, que mostram a folha como ela sai no papel. */
+
+@media screen and (max-width: 760px) {
+  .proposta:not(.modelo-folha *) .numeros-proposta {
+    white-space: normal;
+  }
+
+  .proposta:not(.modelo-folha *) .cabecalho-proposta.simples,
+  .proposta:not(.modelo-folha *) .faixa-abaixo {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 8px;
+  }
+
+  .proposta:not(.modelo-folha *) .simples .numeros-proposta,
+  .proposta:not(.modelo-folha *) .faixa-abaixo .numeros-proposta {
+    text-align: left;
+  }
+
+  .proposta:not(.modelo-folha *) .vertical-topo {
+    align-items: flex-start;
+  }
+
+  .proposta.dividida:not(.modelo-folha *) {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .proposta:not(.modelo-folha *) table,
+  .proposta:not(.modelo-folha *) tbody {
+    display: block;
+  }
+
+  .proposta:not(.modelo-folha *) thead {
+    display: none;
+  }
+
+  .proposta:not(.modelo-folha *) tbody tr {
+    display: grid;
+    grid-template-columns: auto auto minmax(0, 1fr);
+    gap: 6px 16px;
+    padding: 12px 0;
+    border-bottom: 1px solid var(--linha-suave);
+  }
+
+  .proposta:not(.modelo-folha *) tbody td {
+    display: block;
+    padding: 0;
+    border-bottom: none;
+    text-align: left;
+  }
+
+  .proposta:not(.modelo-folha *) tbody td:first-child {
+    grid-column: 1 / -1;
+  }
+
+  .proposta:not(.modelo-folha *) tbody td[data-rotulo]::before {
+    content: attr(data-rotulo) ' ';
+    color: var(--texto-fraco);
+  }
+
+  .proposta:not(.modelo-folha *) tbody td:last-child {
+    grid-column: -2 / -1;
+    text-align: right;
+    font-weight: 600;
+  }
+
+  /* a folha encolhida termina exatamente na largura do cartão */
+  .modelo-folha {
+    width: calc(100% / 0.62);
+  }
+
+  .modelo-folha .proposta.dividida {
+    grid-template-columns: 180px minmax(0, 1fr);
   }
 }

@@ -460,7 +460,7 @@ export default function Orcamento() {
                     {i.nome}
                     <div className="fraco">{i.unidade}</div>
                   </td>
-                  <td className="c">
+                  <td className="c" data-rotulo="Qtd.">
                     <input
                       className="celula"
                       type="number"
@@ -472,7 +472,7 @@ export default function Orcamento() {
                       onBlur={gravarRascunho}
                     />
                   </td>
-                  <td className="c">
+                  <td className="c" data-rotulo="Preço un.">
                     <input
                       className="celula larga"
                       type="number"
@@ -484,8 +484,8 @@ export default function Orcamento() {
                       onBlur={gravarRascunho}
                     />
                   </td>
-                  <td className="n">{moeda(i.qtd * precoDoItem(orcamento, i))}</td>
-                  <td className="c coluna-na-proposta">
+                  <td className="n" data-rotulo="Total">{moeda(i.qtd * precoDoItem(orcamento, i))}</td>
+                  <td className="c coluna-na-proposta" data-rotulo="Na proposta">
                     <input
                       type="checkbox"
                       className="na-proposta"
