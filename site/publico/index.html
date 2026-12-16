@@ -141,6 +141,16 @@
         .entrar { padding: 6px 12px; }
         .marca { font-size: 16px; }
       }
+      .abertura .dentro { display: grid; grid-template-columns: minmax(0, 1fr) 270px; gap: 56px; align-items: center; }
+      .filme { display: block; width: 100%; aspect-ratio: 9 / 16; border-radius: 22px; border: 1px solid rgba(255, 255, 255, 0.22); background: #0a1f33; }
+      @media (max-width: 720px) {
+        .abertura .dentro { grid-template-columns: minmax(0, 1fr); gap: 36px; }
+        .filme { max-width: 290px; margin: 0 auto; }
+      }
+      @media (max-width: 370px) {
+        .topo .dentro { gap: 8px; padding-left: 14px; padding-right: 14px; }
+        .menu { gap: 9px; }
+      }
 </style>
   </head>
   <body>
@@ -173,6 +183,9 @@
           </p>
           <a class="botao" href="#contato">Quero testar</a>
         </div>
+        <video class="filme" controls playsinline preload="none" poster="tekclima-funcionalidades-capa.jpg" aria-label="Vídeo das funcionalidades do Tekclima">
+          <source src="tekclima-funcionalidades.mp4" type="video/mp4" />
+        </video>
       </div>
     </section>
 

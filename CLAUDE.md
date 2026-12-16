@@ -209,9 +209,12 @@ caminho novo.
   `wrangler.jsonc`); o antigo `frizo.pedro-4f6.workers.dev` continua ligado
   porque há propostas enviadas com ele. O site fica na raiz
   (Worker `tekclima-site`, pasta `site/`, publicado à mão com
-  `npx wrangler deploy` dentro dela). Falta ligar o Email Routing de `contato@`
-  para pedro@rhrenovaveis.com.br: a Cloudflare só aceita depois que o domínio
-  ficar ativo. O climapro.com.br ficou sem uso.
+  `npx wrangler deploy` dentro dela). Os dois no ar desde 16/12. O vídeo do site
+  passa pelo `site/video.js`, porque o iPhone só toca vídeo entregue em pedaços;
+  não tirar. O `contato@` ainda não recebe: a regra para pedro@rhrenovaveis.com.br
+  está criada, mas a Cloudflare só liga o Email Routing depois que o `MX 0 .` e o
+  SPF `-all` importados do Registro.br forem apagados no painel (o wrangler não
+  mexe em DNS). O climapro.com.br ficou sem uso.
 - Colunas órfãs no banco, da faxina de outubro: `uso` e `ultima_limpeza` em
   `equipamentos`, `cobrancas` em `orcamentos`. Só apagar com backup feito e
   autorização dele.
