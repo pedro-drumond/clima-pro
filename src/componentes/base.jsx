@@ -214,7 +214,7 @@ export function Linha({ children }) {
 
 export function Marcador({ situacao }) {
   const nomes = {
-    contato: 'Primeiro contato',
+    contato: 'Em elaboração',
     enviado: 'Enviado',
     fechado: 'Fechado',
     instalado: 'Entregue',
