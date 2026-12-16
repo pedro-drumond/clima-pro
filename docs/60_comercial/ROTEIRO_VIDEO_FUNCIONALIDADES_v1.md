@@ -4,6 +4,11 @@ Explica todas as telas. Não é comercial. Gravado na conta de demonstração
 (Silva Ar-Condicionado). Cada capítulo funciona sozinho, para cortar depois.
 A narração é o texto a colar no ElevenLabs; "Tela" é o que aparece.
 
+**Formato: vertical (9:16)**, pedido do Pedro em 16/12, porque a maioria vai abrir
+no celular. Gravar o sistema na largura de celular (cerca de 400 px), em que ele
+já se rearruma. Nessa largura as quatro colunas do quadro ficam uma embaixo da
+outra: no capítulo 8, trocar de etapa pelas setinhas do cartão, não arrastando.
+
 ## 1. Abertura
 Tela: login e quadro de orçamentos.
 
