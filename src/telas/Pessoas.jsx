@@ -38,12 +38,12 @@ export default function Pessoas() {
         .includes(busca.toLowerCase())
     )
 
-  function criar() {
-    const novoId = salvarPessoa(
+  async function criar() {
+    const novoId = await salvarPessoa(
       { nome: 'Novo contato', tipo: 'pf', documento: '', whatsapp: '', email: '', endereco: '' },
       conta.id
     )
-    navegar('/pessoas/' + novoId)
+    if (novoId) navegar('/pessoas/' + novoId)
   }
 
   return (

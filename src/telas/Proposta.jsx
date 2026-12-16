@@ -43,7 +43,8 @@ export default function Proposta() {
     porMargem
       ? Number(i.custoUnit) / (1 - (Number(orcamento.margemPct) + Number(orcamento.impostoPct)) / 100)
       : Number(i.precoUnit)
-  const validade = somarDias(orcamento.enviadoEm || orcamento.criadoEm, orcamento.validadeDias)
+  // validade renovada pelo instalador vale mais que a conta dos dias do envio
+  const validade = orcamento.validadeAte || somarDias(orcamento.enviadoEm || orcamento.criadoEm, orcamento.validadeDias)
   const somaItens = itens.reduce((s, i) => s + i.qtd * preco(i), 0)
   const premio = orcamento.seguro ? Number(orcamento.seguroPremio) || 0 : 0
   const passouDaValidade = new Date(validade).setHours(23, 59, 59) < Date.now()

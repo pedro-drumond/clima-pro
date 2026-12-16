@@ -19,9 +19,8 @@ const ASSUNTOS = [
         </p>
         <p>
           O orçamento anda sozinho de <strong>em elaboração</strong> para <strong>enviados</strong> na primeira vez que
-          você copia o link, gera o PDF ou abre o WhatsApp — é isso que agenda a primeira cobrança. Para mover à mão,
-          arraste o cartão para a coluna que quiser, ou use as duas setinhas que aparecem no canto de cima dele. Cada
-          passagem guarda a data em que aconteceu.
+          você copia o link, gera o PDF ou abre o WhatsApp. Para mover à mão, arraste o cartão para a coluna que quiser, ou
+          use as duas setinhas que aparecem embaixo, no próprio cartão. Cada passagem guarda a data em que aconteceu.
         </p>
         <p>
           O botão <strong>Novo orçamento</strong> já abre o orçamento pronto para preencher. Cada item entra com o preço
@@ -31,13 +30,23 @@ const ASSUNTOS = [
         </p>
         <p>
           Todo item nasce com a caixa <strong>Na proposta</strong> marcada. Desmarcando, o item some da proposta que o
-          cliente vê, mas o valor dele continua no total. A caixa do alto da coluna marca ou desmarca todos de uma vez.
+          cliente vê, mas o valor dele continua no total. Embaixo da coluna, <strong>Desmarcar todos</strong> e <strong>Marcar todos</strong> fazem isso de uma vez.
           A <strong>lixeira</strong> tira o item do orçamento.
         </p>
         <p>
           O preço ao cliente é a soma de tudo. Se quiser cobrar outro valor, maior ou menor, clique no{' '}
           <strong>lápis</strong> ao lado dele e digite. Esse passa a ser o total da proposta, e{' '}
           <strong>Voltar para a soma</strong> desfaz.
+        </p>
+        <p>
+          Se o cliente ainda não está na lista, clique em <strong>Novo cliente</strong> ali mesmo e cadastre com nome,
+          WhatsApp e e-mail. Embaixo dos itens ficam as <strong>condições</strong>: a validade em dias, o pagamento, as
+          observações e a caixa que mostra ou esconde do cliente o valor item a item.
+        </p>
+        <p>
+          Quando o cliente responde fora do link, use <strong>Fechou</strong> ou <strong>Perdeu</strong> dentro do
+          orçamento. Serviço feito, clique em <strong>Marcar como entregue</strong>: é essa data que conta para o
+          lembrete de limpeza.
         </p>
       </>
     ),
@@ -55,7 +64,7 @@ const ASSUNTOS = [
           quando você tem que chamar.
         </p>
         <p>
-          O desenho antes do nome é a temperatura, e ela vem da última ação registrada — nunca do seu palpite. O{' '}
+          O desenho antes de cada ação é a temperatura, e ela vem do que o cliente fez — nunca do seu palpite. O{' '}
           <strong>cubo de gelo</strong> é negócio frio, as <strong>ondas de calor</strong> morno, a{' '}
           <strong>chama</strong> quente.
         </p>
@@ -66,9 +75,9 @@ const ASSUNTOS = [
         </p>
         <p>
           No canto de cima à direita fica só a data: cinza é o dia de chamar, <strong>laranja com alerta</strong> é
-          esse dia já passado, e <strong>vermelho com alerta</strong> é a validade vencida, quando o link do cliente
-          deixa de aceitar aprovação. A tarja na borda esquerda do cartão acompanha. Cartão sem tarja não precisa de
-          ninguém hoje.
+          esse dia já passado. A tarja na borda esquerda do cartão fica <strong>laranja</strong> quando passou o dia de
+          chamar e <strong>vermelha</strong> quando a validade venceu e o link do cliente deixou de aceitar aprovação.
+          Cartão sem tarja não precisa de ninguém hoje.
         </p>
         <p>
           Orçamento que saiu e nunca recebeu nenhuma ação acende sozinho depois de <strong>sete dias</strong>. Esse
@@ -91,7 +100,8 @@ const ASSUNTOS = [
     texto: (
       <>
         <p>
-          Passando o mouse no cartão aparece um <strong>balão</strong> no rodapé. Ele abre primeiro os três desenhos de
+          Na coluna <strong>Enviados</strong>, passando o mouse no cartão aparece um <strong>balão</strong> no rodapé; no
+          celular ele já fica à mostra. Ele abre primeiro os três desenhos de
           temperatura; você escolhe um e aí aparecem as frases daquela temperatura.
         </p>
         <ul>
@@ -116,12 +126,12 @@ const ASSUNTOS = [
         </p>
         <p>
           Se nenhuma frase servir, o campo <strong>Outro</strong> aceita o que você quiser escrever, junto com a data.
-          No cartão aparece só o começo do texto; o resto fica guardado e você lê abrindo o orçamento. Nas contas do
-          Financeiro os textos livres contam todos juntos como "Outro", porque frase escrita à mão não dá para agrupar.
+          No cartão aparece só o começo do texto; o resto fica guardado e
+          você lê abrindo o orçamento.
         </p>
         <p>
-          No mesmo menu, embaixo, fica o <strong>Perdido</strong>. E quando a validade vence o balão dá lugar a{' '}
-          <strong>Renovar</strong>, que empurra o prazo mantendo o preço, e <strong>Perdido</strong>.
+          No mesmo menu, embaixo, fica o <strong>Perdido</strong>, que pergunta o motivo. Quando a validade vence aparece
+          também <strong>Renovar validade</strong>, que dá um prazo novo mantendo o preço.
         </p>
       </>
     ),
@@ -150,8 +160,8 @@ const ASSUNTOS = [
           </li>
         </ul>
         <p>
-          Passada a validade, o link para de aceitar aprovação. Para liberar de novo, é só renovar a validade dentro do
-          orçamento.
+          Passada a validade, o link para de aceitar aprovação. Para liberar de novo, clique no balão do
+          cartão, no quadro, e em <strong>Renovar validade</strong>. O cliente usa o mesmo link.
         </p>
         <p>
           A aparência da proposta — o modelo e a cor — fica em Orçamentos, no botão{' '}
@@ -226,8 +236,8 @@ const ASSUNTOS = [
           automaticamente.
         </p>
         <p>
-          Na ficha de cada pessoa ficam os aparelhos instalados, com ambiente, marca, BTU e a data da última limpeza. É
-          isso que faz a pessoa aparecer na lista de quem chamar quando chega a época da manutenção.
+          Na ficha de cada pessoa ficam os aparelhos instalados, com ambiente, marca, BTU e a data de instalação, e todos
+          os orçamentos dela.
         </p>
         <p>
           Em cima da lista fica o filtro <strong>Limpeza vencida</strong>: quem já passou do tempo desde o último
@@ -264,7 +274,7 @@ const ASSUNTOS = [
   {
     id: 'financeiro',
     titulo: 'Financeiro',
-    resumo: 'Quanto você orçou, fechou e quanto sobrou',
+    resumo: 'Quanto você orçou, fechou e perdeu',
     icone: Icone.grafico,
     texto: (
       <>
@@ -294,13 +304,13 @@ const ASSUNTOS = [
     texto: (
       <>
         <p>
-          Sobraram duas caixas. A validade e as condições de pagamento são definidas dentro do próprio orçamento, com o
+          São duas caixas. A validade e as condições de pagamento são definidas dentro do próprio orçamento, com o
           botão <strong>Salvar como padrão da empresa</strong> para os próximos já nascerem com elas.
         </p>
         <ul>
           <li>
-            <strong>Dados que saem no orçamento</strong> — nome, documento, telefone, endereço e logo, que aparecem no
-            cabeçalho da proposta.
+            <strong>Dados que saem no orçamento</strong> — nome, documento, telefone, e-mail, endereço e logo. Com a logo
+            colocada, ela aparece no alto da proposta.
           </li>
           <li>
             <strong>Lembrete de limpeza</strong> — quantos meses depois da entrega o cliente volta para a lista.
@@ -308,6 +318,24 @@ const ASSUNTOS = [
         </ul>
         <p>
           O modelo e a cor da proposta ficam em Orçamentos, no botão <strong>Modelos</strong>.
+        </p>
+      </>
+    ),
+  },
+  {
+    id: 'carol',
+    titulo: 'Carol',
+    resumo: 'A assistente que tira dúvidas do sistema',
+    icone: Icone.telefone,
+    texto: (
+      <>
+        <p>
+          O botão no canto de baixo, à direita, abre a conversa com a <strong>Carol</strong>. Escreva a dúvida do seu
+          jeito, como <em>onde eu coloco a minha logo?</em>, e ela responde o passo a passo.
+        </p>
+        <p>
+          Ela explica como usar o sistema, mas não mexe nos seus orçamentos nem vê os seus dados. O que ela não souber
+          responder vai para o nosso time, que entra em contato com você. São até 30 perguntas por dia por empresa.
         </p>
       </>
     ),
