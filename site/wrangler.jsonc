@@ -1,9 +1,14 @@
 {
-  // O site do Clima Pro: uma página só, sem build. Fica num Worker separado
-  // do sistema, para o endereço climapro.com.br mostrar o site e o
-  // app.climapro.com.br abrir o sistema.
-  "name": "climapro-site",
+  // O site do Tekclima: uma página só, sem build. Fica num Worker separado do
+  // sistema: tekclima.com.br mostra o site e app.tekclima.com.br abre o sistema.
+  // Publicar: npx wrangler deploy, dentro desta pasta.
+  "name": "tekclima-site",
   "compatibility_date": "2026-10-02",
+  "workers_dev": true,
+  "routes": [
+    { "pattern": "tekclima.com.br", "custom_domain": true },
+    { "pattern": "www.tekclima.com.br", "custom_domain": true }
+  ],
   "assets": {
     "directory": "./publico"
   }

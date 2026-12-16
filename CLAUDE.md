@@ -200,9 +200,11 @@ caminho novo.
 - **Domínio tekclima.com.br** (comprado em 14/12, no CPF do Pedro): DNS na
   Cloudflare desde 16/12. O sistema fica em `app.tekclima.com.br` (rota no
   `wrangler.jsonc`); o antigo `frizo.pedro-4f6.workers.dev` continua ligado
-  porque há propostas enviadas com ele. Falta: o site na raiz (amostra em
-  `amostras/site_tekclima/`, espera o ok do Pedro) e o Email Routing para
-  `contato@`. O climapro.com.br ficou sem uso.
+  porque há propostas enviadas com ele. O site fica na raiz
+  (Worker `tekclima-site`, pasta `site/`, publicado à mão com
+  `npx wrangler deploy` dentro dela). Falta ligar o Email Routing de `contato@`
+  para pedro@rhrenovaveis.com.br: a Cloudflare só aceita depois que o domínio
+  ficar ativo. O climapro.com.br ficou sem uso.
 - Colunas órfãs no banco, da faxina de outubro: `uso` e `ultima_limpeza` em
   `equipamentos`, `cobrancas` em `orcamentos`. Só apagar com backup feito e
   autorização dele.
